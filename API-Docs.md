@@ -1,4 +1,5 @@
 ## api 문서 전체
+[api문서 주소](https://clear-index-f4b.notion.site/9d3707de7d70418db1313609f95b471d?v=b08c7e49b56842cb8925e44ffc7a577f)
 <img width="944" alt="image" src="https://user-images.githubusercontent.com/78727847/226093034-9c9efc57-51cf-4e4e-bb97-717984304aa5.png">
 
 ## api 문서 내부
@@ -8,4 +9,3 @@
 <img width="415" alt="image" src="https://user-images.githubusercontent.com/78727847/226093233-bd8e59bf-d246-4500-8c3e-a6d75198f352.png">
 </p>
 
-[api문서 주소](https://clear-index-f4b.notion.site/9d3707de7d70418db1313609f95b471d?v=b08c7e49b56842cb8925e44ffc7a577f)
